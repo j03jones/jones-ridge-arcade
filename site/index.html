@@ -159,7 +159,7 @@
 <div class="bar" aria-hidden="true">
   <div><div class="lbl">1UP</div><div class="val">00</div></div>
   <div class="mid"><div class="lbl">HI-SCORE</div><span class="val" id="hiBar">-------</span></div>
-  <div class="right"><div class="lbl">GAMES</div><div class="val">09</div></div>
+  <div class="right"><div class="lbl">GAMES</div><div class="val">10</div></div>
 </div>
 
 <header class="marquee">
@@ -468,6 +468,52 @@
       <div class="name">TURBO DRIFT</div>
       <div class="desc">Slide the diner&rsquo;s hot rod through winding night roads and deliver the orders before they go cold.</div>
       <div class="top" data-game="drift"></div>
+      <span class="play"><span class="arrow">&#9654;</span> PLAY</span>
+    </div>
+  </a>
+  <a class="card" href="/lunar/">
+    <div class="screen"><svg class="art" viewBox="0 0 320 200" aria-hidden="true">
+      <defs>
+        <linearGradient id="lnbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#020410"/><stop offset="1" stop-color="#0b1634"/></linearGradient>
+        <radialGradient id="lnsun"><stop offset="0" stop-color="#fffbe8"/><stop offset=".12" stop-color="#ffecc8" stop-opacity=".8"/><stop offset="1" stop-color="#ffdcaa" stop-opacity="0"/></radialGradient>
+        <radialGradient id="lnplanet" cx=".3" cy=".3"><stop offset="0" stop-color="#5ab8ff"/><stop offset=".6" stop-color="#1d5fb0"/><stop offset="1" stop-color="#0a2450"/></radialGradient>
+        <linearGradient id="lnground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4c8d6"/><stop offset=".25" stop-color="#5a5e70"/><stop offset="1" stop-color="#14161e"/></linearGradient>
+        <linearGradient id="lnbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6fb"/><stop offset="1" stop-color="#5a6276"/></linearGradient>
+        <linearGradient id="lnbeam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6d2" stop-opacity=".45"/><stop offset="1" stop-color="#fff6d2" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="320" height="200" fill="url(#lnbg)"/>
+      <g fill="#fff"><circle cx="40" cy="60" r="1"/><circle cx="120" cy="20" r="1.2"/><circle cx="170" cy="50" r=".8"/><circle cx="210" cy="14" r="1"/><circle cx="300" cy="80" r="1"/><circle cx="90" cy="90" r=".8"/><circle cx="150" cy="96" r="1"/></g>
+      <circle cx="34" cy="28" r="46" fill="url(#lnsun)"/>
+      <circle cx="252" cy="44" r="26" fill="url(#lnplanet)"/>
+      <path d="M226 44 A26 26 0 0 0 278 44 A26 26 0 0 1 240 66 Z" fill="#00000a" fill-opacity=".55"/>
+      <path d="M0 130 L30 112 L62 124 L98 98 L140 120 L180 104 L220 122 L262 100 L320 118 L320 200 L0 200Z" fill="#2c3450"/>
+      <path d="M0 150 Q 60 140 110 148 Q 160 156 200 146 Q 260 136 320 146 L320 200 L0 200Z" fill="url(#lnground)"/>
+      <!-- crater -->
+      <path d="M196 147 Q 214 178 236 147Z" fill="#0a0b12"/>
+      <!-- drone + charge -->
+      <g transform="translate(238 80)"><ellipse cx="-12" cy="-8" rx="10" ry="2" fill="#c8dcff" fill-opacity=".3"/><ellipse cx="12" cy="-8" rx="10" ry="2" fill="#c8dcff" fill-opacity=".3"/><path d="M-16 -2 Q-15 -10 0 -10 Q15 -10 16 -2 Q9 6 0 6 Q-9 6 -16 -2Z" fill="#7a8498"/><ellipse cx="0" cy="-1" rx="6" ry="3.5" fill="#10121a"/><circle cx="2" cy="-1" r="2.4" fill="#ff3d6e"/></g>
+      <ellipse cx="226" cy="112" rx="4" ry="5.5" fill="#d0d6e2"/><circle cx="226" cy="112" r="9" fill="#ff5a3c" fill-opacity=".3"/>
+      <!-- lasers -->
+      <path d="M150 128 L250 128" stroke="#5cd8ff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round"/><path d="M170 128 L250 128" stroke="#e6fbff" stroke-width="2" stroke-linecap="round"/>
+      <path d="M98 112 L112 52" stroke="#ff78dc" stroke-opacity=".5" stroke-width="6" stroke-linecap="round"/><path d="M100 104 L112 52" stroke="#ffe6fa" stroke-width="2" stroke-linecap="round"/>
+      <!-- rover, mid-jump -->
+      <g transform="translate(110 122) rotate(-6)">
+        <path d="M44 -6 L160 8 L160 40 L44 2Z" fill="url(#lnbeam)"/>
+        <g fill="#16181f" stroke="#8c95a8" stroke-width="3"><circle cx="-30" cy="18" r="8"/><circle cx="0" cy="20" r="8"/><circle cx="30" cy="18" r="8"/></g>
+        <path d="M-42 8 L-44 -4 L-36 -12 L30 -12 L44 -4 L42 8Z" fill="url(#lnbody)"/>
+        <rect x="-40" y="-2" width="82" height="4" fill="#e8323e"/>
+        <path d="M-2 -12 Q2 -32 22 -30 Q34 -28 34 -12Z" fill="#48a8e0"/>
+        <rect x="-36" y="-26" width="30" height="14" rx="4" fill="#f0b040"/>
+        <rect x="-16" y="-32" width="8" height="7" rx="2" fill="#8e97aa"/>
+        <circle cx="41" cy="-5" r="3" fill="#fffbe0"/>
+      </g>
+      <g fill="#c4c8d6" fill-opacity=".5"><circle cx="66" cy="146" r="3"/><circle cx="54" cy="140" r="2"/><circle cx="44" cy="146" r="2.5"/></g>
+    </svg></div>
+    <div class="info">
+      <div class="slot">GAME 10</div>
+      <div class="name">LUNAR LUNCH RUN</div>
+      <div class="desc">Drive the diner&rsquo;s lunch rover across the moon: jump craters, blast boulders and shoot down scrap drones.</div>
+      <div class="top" data-game="lunar"></div>
       <span class="play"><span class="arrow">&#9654;</span> PLAY</span>
     </div>
   </a>

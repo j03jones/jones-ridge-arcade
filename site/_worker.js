@@ -20,6 +20,7 @@ const GAMES = {
   chomp: { key: 'top10:chomp', maxScore: 10000000 },
   stack: { key: 'top10:stack', maxScore: 10000000 },
   drift: { key: 'top10:drift', maxScore: 10000000 },
+  lunar: { key: 'top10:lunar', maxScore: 10000000 },
 };
 
 const MAX_ENTRIES = 10;
